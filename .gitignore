@@ -1,0 +1,7 @@
+logs/
+results/
+*.log
+dataset/
+!dataset/data.csv
+!dataset/preprocess.py
+*.out
